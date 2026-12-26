@@ -1,0 +1,1563 @@
+[
+  {
+    "id": "c001",
+    "name": "에테르 절단검",
+    "type": "무기",
+    "rarity": "일반",
+    "description": "장비한다. 공격 피해 +2. 내구도 4.",
+    "condition": "장비 슬롯이 비어 있거나 교체 가능",
+    "effect": {
+      "slot": "weapon",
+      "attack": 2,
+      "durability": 4
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "무기"
+  },
+  {
+    "id": "c002",
+    "name": "황동 위상 방패",
+    "type": "방패",
+    "rarity": "희귀",
+    "description": "장착 시 방어력 +2. 내구도 3.",
+    "condition": "장비 슬롯이 비어 있거나 교체 가능",
+    "effect": {
+      "slot": "shield",
+      "armor": 2,
+      "durability": 3
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "방패"
+  },
+  {
+    "id": "c003",
+    "name": "용비늘 투구",
+    "type": "투구",
+    "rarity": "희귀",
+    "description": "최대 체력 +2. 내구도 3.",
+    "condition": "장비 슬롯이 비어 있거나 교체 가능",
+    "effect": {
+      "slot": "helmet",
+      "maxHp": 2,
+      "durability": 3
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "투구"
+  },
+  {
+    "id": "c004",
+    "name": "증기동력 흉갑",
+    "type": "갑옷",
+    "rarity": "일반",
+    "description": "방어력 +1. 내구도 4.",
+    "condition": "장비 슬롯이 비어 있거나 교체 가능",
+    "effect": {
+      "slot": "armor",
+      "armor": 1,
+      "durability": 4
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "갑옷"
+  },
+  {
+    "id": "c005",
+    "name": "성운 나침반",
+    "type": "장신구",
+    "rarity": "영웅",
+    "description": "턴 시작 시 10% 확률로 카드 1장 추가 드로우.",
+    "condition": "장비 슬롯이 비어 있거나 교체 가능",
+    "effect": {
+      "slot": "trinket",
+      "bonusDraw": 0.1,
+      "durability": 3
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "장신구"
+  },
+  {
+    "id": "c006",
+    "name": "플라즈마 화살",
+    "type": "공격",
+    "rarity": "일반",
+    "description": "대상에게 피해 4를 준다.",
+    "condition": "생존한 상대 1명 선택",
+    "effect": {
+      "damage": 4
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "c007",
+    "name": "룬 폭격",
+    "type": "공격",
+    "rarity": "희귀",
+    "description": "대상에게 피해 6을 준다.",
+    "condition": "생존한 상대 1명 선택",
+    "effect": {
+      "damage": 6
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "c008",
+    "name": "연쇄 번개",
+    "type": "공격",
+    "rarity": "영웅",
+    "description": "선택한 대상을 포함해 생존자 최대 3명에게 피해 3.",
+    "condition": "대상 1명 선택, 서버가 추가 대상 결정",
+    "effect": {
+      "damage": 3,
+      "multi": 3
+    },
+    "target": "multi",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "c009",
+    "name": "나노 수복액",
+    "type": "회복",
+    "rarity": "일반",
+    "description": "체력을 5 회복한다.",
+    "condition": "자신",
+    "effect": {
+      "heal": 5
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "회복"
+  },
+  {
+    "id": "c010",
+    "name": "피닉스 혈청",
+    "type": "회복",
+    "rarity": "희귀",
+    "description": "체력을 9 회복한다.",
+    "condition": "자신",
+    "effect": {
+      "heal": 9
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "회복"
+  },
+  {
+    "id": "c011",
+    "name": "마력 장벽",
+    "type": "방어",
+    "rarity": "일반",
+    "description": "방어막 4를 얻는다.",
+    "condition": "자신",
+    "effect": {
+      "shield": 4
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "방어"
+  },
+  {
+    "id": "c012",
+    "name": "반사 각인",
+    "type": "반격",
+    "rarity": "희귀",
+    "description": "다음에 받는 단일 공격 피해의 3을 공격자에게 되돌린다.",
+    "condition": "자신",
+    "effect": {
+      "reflect": 3
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "반격"
+  },
+  {
+    "id": "c013",
+    "name": "시간 정지 파편",
+    "type": "상태 이상",
+    "rarity": "영웅",
+    "description": "대상의 다음 턴 공격 피해를 2 감소시킨다.",
+    "condition": "생존한 상대 1명 선택",
+    "effect": {
+      "weaken": 2
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "상태 이상"
+  },
+  {
+    "id": "c014",
+    "name": "공허의 사슬",
+    "type": "상태 이상",
+    "rarity": "전설",
+    "description": "대상의 다음 턴 카드 사용을 1회 봉인한다.",
+    "condition": "생존한 상대 1명 선택",
+    "effect": {
+      "silence": 1
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "상태 이상"
+  },
+  {
+    "id": "c015",
+    "name": "불사조의 계약",
+    "type": "특수 효과",
+    "rarity": "전설",
+    "description": "이번 턴 처음 탈락할 피해를 1 체력으로 버틴다.",
+    "condition": "자신",
+    "effect": {
+      "lastStand": 1
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "c016",
+    "name": "운명의 재작성",
+    "type": "즉사 판정",
+    "rarity": "전설",
+    "description": "대상에게 25% 확률로 즉사 판정, 실패 시 피해 3.",
+    "condition": "생존한 상대 1명 선택",
+    "effect": {
+      "executeChance": 0.25,
+      "damage": 3
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "즉사 판정"
+  },
+  {
+    "id": "c017",
+    "name": "응급 드론",
+    "type": "특수 효과",
+    "rarity": "일반",
+    "description": "카드 2장을 뽑는다.",
+    "condition": "자신",
+    "effect": {
+      "draw": 2
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "c018",
+    "name": "에테르 과충전",
+    "type": "특수 효과",
+    "rarity": "희귀",
+    "description": "이번 턴 다음 공격 피해 +3.",
+    "condition": "자신",
+    "effect": {
+      "nextDamage": 3
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "c019",
+    "name": "기어 회수",
+    "type": "특수 효과",
+    "rarity": "일반",
+    "description": "장착 장비 내구도를 2 회복한다.",
+    "condition": "자신",
+    "effect": {
+      "repair": 2
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "c020",
+    "name": "연막 전개",
+    "type": "방어",
+    "rarity": "일반",
+    "description": "다음 단일 공격을 회피한다.",
+    "condition": "자신",
+    "effect": {
+      "evade": 1
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "방어"
+  },
+  {
+    "id": "c021",
+    "name": "흡혈 탄환",
+    "type": "공격",
+    "rarity": "희귀",
+    "description": "피해 3, 피해량만큼 최대 3 회복한다.",
+    "condition": "생존한 상대 1명 선택",
+    "effect": {
+      "damage": 3,
+      "lifesteal": 3
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "c022",
+    "name": "대지의 맥동",
+    "type": "방어",
+    "rarity": "영웅",
+    "description": "모든 생존 플레이어에게 방어막 2 부여.",
+    "condition": "광역",
+    "effect": {
+      "shieldAll": 2
+    },
+    "target": "all",
+    "duration": 1,
+    "visual": "방어"
+  },
+  {
+    "id": "c023",
+    "name": "정전기 폭풍",
+    "type": "공격",
+    "rarity": "영웅",
+    "description": "모든 상대에게 피해 2.",
+    "condition": "광역",
+    "effect": {
+      "damageAll": 2
+    },
+    "target": "all",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "c024",
+    "name": "용의 숨결",
+    "type": "공격",
+    "rarity": "전설",
+    "description": "대상에게 피해 8. 자신은 피해 1을 받는다.",
+    "condition": "생존한 상대 1명 선택",
+    "effect": {
+      "damage": 8,
+      "selfDamage": 1
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "c025",
+    "name": "마나 배터리",
+    "type": "특수 효과",
+    "rarity": "일반",
+    "description": "카드 1장을 뽑고 방어막 1을 얻는다.",
+    "condition": "자신",
+    "effect": {
+      "draw": 1,
+      "shield": 1
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "c026",
+    "name": "망각의 파동",
+    "type": "상태 이상",
+    "rarity": "희귀",
+    "description": "대상의 보호막을 3 제거한다.",
+    "condition": "생존한 상대 1명 선택",
+    "effect": {
+      "stripShield": 3
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "상태 이상"
+  },
+  {
+    "id": "c027",
+    "name": "재귀 방벽",
+    "type": "반격",
+    "rarity": "영웅",
+    "description": "다음에 받는 공격 피해를 4 감소시킨다.",
+    "condition": "자신",
+    "effect": {
+      "reduceNext": 4
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "반격"
+  },
+  {
+    "id": "c028",
+    "name": "심연의 도박",
+    "type": "특수 효과",
+    "rarity": "희귀",
+    "description": "50% 확률로 체력 6 회복, 실패 시 피해 3.",
+    "condition": "자신",
+    "effect": {
+      "gamble": 1
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "c029",
+    "name": "고대 룬 폭발",
+    "type": "공격",
+    "rarity": "전설",
+    "description": "대상에게 피해 5, 무작위 다른 상대에게 피해 2.",
+    "condition": "생존한 상대 1명 선택",
+    "effect": {
+      "damage": 5,
+      "splash": 2
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "c030",
+    "name": "기계령의 가호",
+    "type": "방어",
+    "rarity": "희귀",
+    "description": "방어막 3, 다음 카드 1장의 효과 +1.",
+    "condition": "자신",
+    "effect": {
+      "shield": 3,
+      "nextPower": 1
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "방어"
+  },
+  {
+    "id": "cx031",
+    "name": "태엽식 폭풍창",
+    "type": "무기",
+    "rarity": "희귀",
+    "description": "공격력 +3. 공격 카드 사용 시 내구도 5 소모.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "slot": "weapon",
+      "attack": 3,
+      "durability": 5
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "무기"
+  },
+  {
+    "id": "cx032",
+    "name": "성운 절연 망토",
+    "type": "갑옷",
+    "rarity": "희귀",
+    "description": "장착 시 방어력 +1, 첫 상태 이상 1회 무효화.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "slot": "armor",
+      "armor": 1,
+      "durability": 4,
+      "statusWard": 1
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "갑옷"
+  },
+  {
+    "id": "cx033",
+    "name": "크로노 코어",
+    "type": "장신구",
+    "rarity": "영웅",
+    "description": "턴 시작 시 추가 카드 1장 확률 35%.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "slot": "trinket",
+      "bonusDraw": 0.35,
+      "durability": 5
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "장신구"
+  },
+  {
+    "id": "cx034",
+    "name": "심연의 왕관",
+    "type": "투구",
+    "rarity": "전설",
+    "description": "최대 체력 +5. 악마의 속삭임에 저항한다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "slot": "helmet",
+      "maxHp": 5,
+      "durability": 4,
+      "curseWard": 1
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "투구"
+  },
+  {
+    "id": "cx035",
+    "name": "룬 각인 흉갑",
+    "type": "갑옷",
+    "rarity": "영웅",
+    "description": "방어력 +3. 내구도 4.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "slot": "armor",
+      "armor": 3,
+      "durability": 4
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "갑옷"
+  },
+  {
+    "id": "cx036",
+    "name": "기계수호자의 팔찌",
+    "type": "장신구",
+    "rarity": "희귀",
+    "description": "보호막 +2를 얻고 소환수 보호를 부여한다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "slot": "trinket",
+      "shield": 2,
+      "beast": 2,
+      "durability": 3
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "장신구"
+  },
+  {
+    "id": "cx037",
+    "name": "용맥 증폭기",
+    "type": "장신구",
+    "rarity": "전설",
+    "description": "다음 공격 피해 +4. 대신 체력 2를 소모한다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "slot": "trinket",
+      "nextPower": 4,
+      "selfDamage": 2,
+      "durability": 2
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "장신구"
+  },
+  {
+    "id": "cx038",
+    "name": "유령철 장검",
+    "type": "무기",
+    "rarity": "영웅",
+    "description": "공격력 +4. 장착 시 즉시 보호막 2.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "slot": "weapon",
+      "attack": 4,
+      "durability": 3,
+      "shield": 2
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "무기"
+  },
+  {
+    "id": "cx039",
+    "name": "수정 렌즈 투구",
+    "type": "투구",
+    "rarity": "희귀",
+    "description": "눈부심과 환각을 막는 광학 렌즈. 방어력 +1.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "slot": "helmet",
+      "armor": 1,
+      "blindWard": 1,
+      "durability": 4
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "투구"
+  },
+  {
+    "id": "cx040",
+    "name": "불사조 깃 장식",
+    "type": "장신구",
+    "rarity": "전설",
+    "description": "최대 체력 +3 및 1회 부활 보호.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "slot": "trinket",
+      "maxHp": 3,
+      "lastStand": true,
+      "durability": 1
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "장신구"
+  },
+  {
+    "id": "cx041",
+    "name": "섬광 룬 플래시",
+    "type": "특수 효과",
+    "rarity": "희귀",
+    "description": "대상의 시야를 교란한다. 다음 공격이 빗나갈 수 있다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "blind": 2
+    },
+    "target": "target",
+    "duration": 2,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "cx042",
+    "name": "서리 감옥",
+    "type": "상태 이상",
+    "rarity": "희귀",
+    "description": "대상을 냉각시켜 다음 턴 행동을 둔화시키고 피해를 약화한다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "cold": 2,
+      "weaken": 1
+    },
+    "target": "target",
+    "duration": 2,
+    "visual": "상태 이상"
+  },
+  {
+    "id": "cx043",
+    "name": "악마의 계약서",
+    "type": "특수 효과",
+    "rarity": "전설",
+    "description": "악마와 계약한다. 대상은 턴마다 체력을 잃고 공격자에게 생명력이 흘러간다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "demonMark": 3
+    },
+    "target": "target",
+    "duration": 3,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "cx044",
+    "name": "수호신의 현현",
+    "type": "방어",
+    "rarity": "전설",
+    "description": "고대 수호신의 영체가 다음 피해 8을 대신 흡수한다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "guardian": 8
+    },
+    "target": "self",
+    "duration": 2,
+    "visual": "방어"
+  },
+  {
+    "id": "cx045",
+    "name": "황혼 독침",
+    "type": "공격",
+    "rarity": "희귀",
+    "description": "맹독을 주입해 대상의 턴마다 체력 2를 빼앗는다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "poison": 3
+    },
+    "target": "target",
+    "duration": 3,
+    "visual": "공격"
+  },
+  {
+    "id": "cx046",
+    "name": "용염 분사기",
+    "type": "공격",
+    "rarity": "영웅",
+    "description": "대상에게 6 피해와 화상 2턴.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "damage": 6,
+      "burn": 2
+    },
+    "target": "target",
+    "duration": 2,
+    "visual": "공격"
+  },
+  {
+    "id": "cx047",
+    "name": "신경망 교란",
+    "type": "상태 이상",
+    "rarity": "희귀",
+    "description": "상대의 신경 인터페이스를 교란해 다음 카드 한 장을 무효화한다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "hack": true
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "상태 이상"
+  },
+  {
+    "id": "cx048",
+    "name": "공허의 낙인",
+    "type": "상태 이상",
+    "rarity": "영웅",
+    "description": "대상은 다음 공격에서 추가 피해 3을 받는다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "vulnerable": 3
+    },
+    "target": "target",
+    "duration": 2,
+    "visual": "상태 이상"
+  },
+  {
+    "id": "cx049",
+    "name": "마력 역류",
+    "type": "반격",
+    "rarity": "희귀",
+    "description": "다음 공격자에게 피해 4를 되돌린다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "reflect": 4
+    },
+    "target": "self",
+    "duration": 2,
+    "visual": "반격"
+  },
+  {
+    "id": "cx050",
+    "name": "성광의 파동",
+    "type": "회복",
+    "rarity": "희귀",
+    "description": "자신을 5 회복하고 모든 상태 이상을 제거한다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "heal": 5,
+      "cleanse": true
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "회복"
+  },
+  {
+    "id": "cx051",
+    "name": "기어폭풍 포격",
+    "type": "공격",
+    "rarity": "전설",
+    "description": "모든 적에게 4 피해.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "damageAll": 4
+    },
+    "target": "all",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "cx052",
+    "name": "균열 연쇄 번개",
+    "type": "공격",
+    "rarity": "영웅",
+    "description": "선택한 적과 무작위 적 2명에게 4 피해.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "damage": 4,
+      "multi": 3
+    },
+    "target": "multi",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "cx053",
+    "name": "생명력 수확",
+    "type": "회복",
+    "rarity": "영웅",
+    "description": "대상에게 4 피해를 주고 피해량만큼 회복한다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "damage": 4,
+      "lifesteal": 4
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "회복"
+  },
+  {
+    "id": "cx054",
+    "name": "운명 재작성",
+    "type": "특수 효과",
+    "rarity": "전설",
+    "description": "카드 2장을 뽑고 다음 공격을 강화한다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "draw": 2,
+      "nextDamage": 3
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "cx055",
+    "name": "에테르 지뢰",
+    "type": "공격",
+    "rarity": "희귀",
+    "description": "대상에게 3 피해. 다음 턴 시작 시 추가 3 피해.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "damage": 3,
+      "delayedDamage": 3
+    },
+    "target": "target",
+    "duration": 2,
+    "visual": "공격"
+  },
+  {
+    "id": "cx056",
+    "name": "수호룬 방벽",
+    "type": "방어",
+    "rarity": "희귀",
+    "description": "자신과 모든 아군이 아닌 생존자에게 보호막 2.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "shieldAll": 2
+    },
+    "target": "all",
+    "duration": 1,
+    "visual": "방어"
+  },
+  {
+    "id": "cx057",
+    "name": "시간 도약",
+    "type": "특수 효과",
+    "rarity": "영웅",
+    "description": "다음 피해를 완전히 회피하고 카드 1장 드로우.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "evade": true,
+      "draw": 1
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "cx058",
+    "name": "기억 소거",
+    "type": "상태 이상",
+    "rarity": "영웅",
+    "description": "대상의 보호막을 제거하고 약화시킨다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "stripShield": 5,
+      "weaken": 2
+    },
+    "target": "target",
+    "duration": 2,
+    "visual": "상태 이상"
+  },
+  {
+    "id": "cx059",
+    "name": "도박사의 룰렛",
+    "type": "특수 효과",
+    "rarity": "희귀",
+    "description": "대성공이면 체력 8 회복, 실패하면 4 피해.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "gamble": true
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "cx060",
+    "name": "영혼 봉인 사슬",
+    "type": "상태 이상",
+    "rarity": "전설",
+    "description": "대상의 직업 능력을 봉인한다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "silence": 2
+    },
+    "target": "target",
+    "duration": 2,
+    "visual": "상태 이상"
+  },
+  {
+    "id": "cx061",
+    "name": "황금 나방 군집",
+    "type": "공격",
+    "rarity": "희귀",
+    "description": "대상 3 피해, 자신은 카드 1장 추가 획득.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "damage": 3,
+      "draw": 1
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "cx062",
+    "name": "대지의 맥박",
+    "type": "회복",
+    "rarity": "영웅",
+    "description": "모든 생존자의 체력을 2 회복한다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "healAll": 2
+    },
+    "target": "all",
+    "duration": 1,
+    "visual": "회복"
+  },
+  {
+    "id": "cx063",
+    "name": "공명 분쇄기",
+    "type": "공격",
+    "rarity": "영웅",
+    "description": "보호막을 최대 8 파괴하고 3 피해.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "stripShield": 8,
+      "damage": 3
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "cx064",
+    "name": "불멸의 서약",
+    "type": "방어",
+    "rarity": "전설",
+    "description": "이번 턴 치명상을 1회 1HP로 버틴다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "lastStand": true,
+      "shield": 3
+    },
+    "target": "self",
+    "duration": 2,
+    "visual": "방어"
+  },
+  {
+    "id": "cx065",
+    "name": "차원 균열탄",
+    "type": "공격",
+    "rarity": "전설",
+    "description": "대상에게 8 피해. 자신도 2 피해.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "damage": 8,
+      "selfDamage": 2
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "cx066",
+    "name": "기계 정령 소환",
+    "type": "특수 효과",
+    "rarity": "희귀",
+    "description": "기계 정령이 다음 피해 5를 대신 받는다.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "beast": 5
+    },
+    "target": "self",
+    "duration": 2,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "cx067",
+    "name": "마력 증폭 영약",
+    "type": "회복",
+    "rarity": "희귀",
+    "description": "체력 3 회복, 다음 카드 효과 +3.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "heal": 3,
+      "nextPower": 3
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "회복"
+  },
+  {
+    "id": "cx068",
+    "name": "망각의 안개",
+    "type": "상태 이상",
+    "rarity": "영웅",
+    "description": "모든 적에게 눈부심 1턴.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "blindAll": 1
+    },
+    "target": "all",
+    "duration": 1,
+    "visual": "상태 이상"
+  },
+  {
+    "id": "cx069",
+    "name": "천공의 심판",
+    "type": "공격",
+    "rarity": "전설",
+    "description": "체력이 가장 높은 적에게 7 피해.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "damage": 7
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "cx070",
+    "name": "연금술사의 변환",
+    "type": "특수 효과",
+    "rarity": "영웅",
+    "description": "장착 중인 장비 내구도를 3 회복하고 카드 1장 드로우.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "repair": 3,
+      "draw": 1
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "cx071",
+    "name": "흡혈 나노섬유",
+    "type": "장신구",
+    "rarity": "영웅",
+    "description": "공격 적중 시 생명력 흡수 2를 부여하는 장비.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "slot": "trinket",
+      "lifesteal": 2,
+      "durability": 4
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "장신구"
+  },
+  {
+    "id": "cx072",
+    "name": "수호신의 가호",
+    "type": "방어",
+    "rarity": "희귀",
+    "description": "보호막 5와 다음 상태 이상 저항.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "shield": 5,
+      "guardian": 3,
+      "statusWard": 1
+    },
+    "target": "self",
+    "duration": 2,
+    "visual": "방어"
+  },
+  {
+    "id": "cx073",
+    "name": "악몽의 거래",
+    "type": "특수 효과",
+    "rarity": "영웅",
+    "description": "체력 3을 지불하고 카드 3장 드로우.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "selfDamage": 3,
+      "draw": 3
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "cx074",
+    "name": "빙결 파편 폭발",
+    "type": "공격",
+    "rarity": "전설",
+    "description": "대상에게 5 피해와 냉기 1턴.",
+    "condition": "카드 사용 가능 시",
+    "effect": {
+      "damage": 5,
+      "cold": 1
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "c075",
+    "name": "성좌의 판결",
+    "type": "특수 효과",
+    "rarity": "희귀",
+    "description": "대상에게 다음 피해 +3 취약을 부여한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "vulnerable": 3
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "c076",
+    "name": "천공의 방벽",
+    "type": "방어",
+    "rarity": "희귀",
+    "description": "보호막 5를 얻는다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "shield": 5
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "방어"
+  },
+  {
+    "id": "c077",
+    "name": "검은 성가",
+    "type": "상태 이상",
+    "rarity": "희귀",
+    "description": "대상에게 악마의 낙인 3턴을 부여한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "demonMark": 3
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "상태 이상"
+  },
+  {
+    "id": "c078",
+    "name": "광휘의 세례",
+    "type": "회복",
+    "rarity": "희귀",
+    "description": "체력 4를 회복하고 상태 이상을 정화한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "heal": 4,
+      "cleanse": true
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "회복"
+  },
+  {
+    "id": "c079",
+    "name": "왕관 파쇄자",
+    "type": "공격",
+    "rarity": "전설",
+    "description": "대상에게 7 피해를 준다. 왕의 권위를 흔든다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "damage": 7,
+      "stripShield": 3
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "c080",
+    "name": "유리눈의 저주",
+    "type": "상태 이상",
+    "rarity": "희귀",
+    "description": "눈부심을 2턴 부여한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "blind": 2
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "상태 이상"
+  },
+  {
+    "id": "c081",
+    "name": "빙결의 사슬",
+    "type": "상태 이상",
+    "rarity": "희귀",
+    "description": "냉기 3턴을 부여한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "cold": 3
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "상태 이상"
+  },
+  {
+    "id": "c082",
+    "name": "역병 나방",
+    "type": "상태 이상",
+    "rarity": "일반",
+    "description": "중독 3턴을 부여한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "poison": 3
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "상태 이상"
+  },
+  {
+    "id": "c083",
+    "name": "용광로의 숨결",
+    "type": "공격",
+    "rarity": "희귀",
+    "description": "대상에게 5 피해와 화상 2턴을 부여한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "damage": 5,
+      "burn": 2
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "c084",
+    "name": "망각의 종",
+    "type": "특수 효과",
+    "rarity": "전설",
+    "description": "모든 상대의 다음 공격을 약화한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "weaken": 2,
+      "damageAll": 1
+    },
+    "target": "multi",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "c085",
+    "name": "수호령 계약",
+    "type": "방어",
+    "rarity": "전설",
+    "description": "다음 피해 8을 수호령이 흡수한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "guardian": 8
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "방어"
+  },
+  {
+    "id": "c086",
+    "name": "피의 서약",
+    "type": "특수 효과",
+    "rarity": "전설",
+    "description": "체력 3을 소모해 다음 공격 피해를 6 강화한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "selfDamage": 3,
+      "nextDamage": 6
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "c087",
+    "name": "시간 도둑의 모래",
+    "type": "특수 효과",
+    "rarity": "희귀",
+    "description": "카드 2장을 뽑는다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "draw": 2
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "c088",
+    "name": "기계 심장",
+    "type": "회복",
+    "rarity": "일반",
+    "description": "체력 3을 회복한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "heal": 3
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "회복"
+  },
+  {
+    "id": "c089",
+    "name": "심연의 창",
+    "type": "공격",
+    "rarity": "전설",
+    "description": "방어막을 4 파괴하고 6 피해를 준다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "damage": 6,
+      "stripShield": 4
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "c090",
+    "name": "별무리 반격",
+    "type": "반격",
+    "rarity": "희귀",
+    "description": "다음 피해의 3을 공격자에게 되돌린다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "reflect": 3
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "반격"
+  },
+  {
+    "id": "c091",
+    "name": "성역의 인장",
+    "type": "방어",
+    "rarity": "일반",
+    "description": "다음 피해 3을 감소한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "reduceNext": 3
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "방어"
+  },
+  {
+    "id": "c092",
+    "name": "운명의 도박",
+    "type": "특수 효과",
+    "rarity": "희귀",
+    "description": "절반의 확률로 체력 7 회복, 실패하면 4 피해.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "gamble": true
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "특수 효과"
+  },
+  {
+    "id": "c093",
+    "name": "차원 도약",
+    "type": "방어",
+    "rarity": "희귀",
+    "description": "다음 단일 공격을 회피한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "evade": true
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "방어"
+  },
+  {
+    "id": "c094",
+    "name": "공허의 균열탄",
+    "type": "공격",
+    "rarity": "희귀",
+    "description": "대상에게 4 피해와 지연 피해 3을 부여한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "damage": 4,
+      "delayedDamage": 3
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "c095",
+    "name": "황금 사과",
+    "type": "회복",
+    "rarity": "일반",
+    "description": "체력 5 회복.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "heal": 5
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "회복"
+  },
+  {
+    "id": "c096",
+    "name": "수정 감옥",
+    "type": "상태 이상",
+    "rarity": "희귀",
+    "description": "대상의 다음 카드 효과를 해킹해 무효화한다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "hack": true
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "상태 이상"
+  },
+  {
+    "id": "c097",
+    "name": "불멸의 맹세",
+    "type": "방어",
+    "rarity": "전설",
+    "description": "이번 생존 턴에 치명상을 1회 버틴다.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "lastStand": true
+    },
+    "target": "self",
+    "duration": 1,
+    "visual": "방어"
+  },
+  {
+    "id": "c098",
+    "name": "폭풍의 심판",
+    "type": "공격",
+    "rarity": "전설",
+    "description": "모든 상대에게 3 피해.",
+    "condition": "자신의 턴, 카드 효과 조건 충족",
+    "effect": {
+      "damageAll": 3
+    },
+    "target": "multi",
+    "duration": 1,
+    "visual": "공격"
+  },
+  {
+    "id": "c099",
+    "name": "해왕의 청금석",
+    "type": "회복",
+    "rarity": "희귀",
+    "description": "MP 4를 회복한다.",
+    "condition": "자신의 턴",
+    "effect": {
+      "mp": 4
+    },
+    "target": "self",
+    "duration": 0,
+    "visual": "마나"
+  },
+  {
+    "id": "c100",
+    "name": "상단의 황금 증서",
+    "type": "특수 효과",
+    "rarity": "일반",
+    "description": "금 5를 획득한다.",
+    "condition": "자신의 턴",
+    "effect": {
+      "gold": 5
+    },
+    "target": "self",
+    "duration": 0,
+    "visual": "금화"
+  },
+  {
+    "id": "c101",
+    "name": "징세관의 사슬",
+    "type": "특수 효과",
+    "rarity": "희귀",
+    "description": "대상에게서 금 3을 빼앗는다.",
+    "condition": "대상 생존",
+    "effect": {
+      "stealGold": 3
+    },
+    "target": "target",
+    "duration": 0,
+    "visual": "사슬"
+  },
+  {
+    "id": "c102",
+    "name": "마력 환전",
+    "type": "특수 효과",
+    "rarity": "희귀",
+    "description": "금 3을 소모해 MP 3을 회복한다.",
+    "condition": "금 3 이상",
+    "effect": {
+      "gold": -3,
+      "mp": 3
+    },
+    "target": "self",
+    "duration": 0,
+    "visual": "환전"
+  },
+  {
+    "id": "c103",
+    "name": "천공의 낙뢰",
+    "type": "공격",
+    "rarity": "희귀",
+    "description": "MP 3을 소모해 대상에게 6 피해를 준다.",
+    "condition": "MP 3 이상",
+    "effect": {
+      "mpCost": 3,
+      "damage": 6
+    },
+    "target": "target",
+    "duration": 0,
+    "visual": "번개"
+  },
+  {
+    "id": "c104",
+    "name": "성역의 재생",
+    "type": "회복",
+    "rarity": "희귀",
+    "description": "MP 2를 소모해 체력 6을 회복한다.",
+    "condition": "MP 2 이상",
+    "effect": {
+      "mpCost": 2,
+      "heal": 6
+    },
+    "target": "self",
+    "duration": 0,
+    "visual": "성역"
+  },
+  {
+    "id": "c105",
+    "name": "공허의 봉인",
+    "type": "상태 이상",
+    "rarity": "전설",
+    "description": "MP 4를 소모해 대상의 다음 카드를 무효화한다.",
+    "condition": "MP 4 이상",
+    "effect": {
+      "mpCost": 4,
+      "hack": true
+    },
+    "target": "target",
+    "duration": 1,
+    "visual": "공허"
+  },
+  {
+    "id": "c106",
+    "name": "에테르 환류",
+    "type": "특수 효과",
+    "rarity": "일반",
+    "description": "MP 1을 소모해 카드 2장을 뽑는다.",
+    "condition": "MP 1 이상",
+    "effect": {
+      "mpCost": 1,
+      "draw": 2
+    },
+    "target": "self",
+    "duration": 0,
+    "visual": "에테르"
+  }
+]

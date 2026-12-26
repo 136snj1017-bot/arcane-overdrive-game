@@ -1,0 +1,132 @@
+[
+  {
+    "id": "class_01",
+    "name": "기어 나이트",
+    "description": "황동 외골격으로 첫 타격을 견딘다.",
+    "ability": "매 턴 처음 받는 피해 2 감소",
+    "condition": "피해를 받을 때",
+    "cooldown": "턴당 1회",
+    "duration": "턴 종료까지",
+    "effectKey": "gear_guard"
+  },
+  {
+    "id": "class_02",
+    "name": "섀도우 해커",
+    "description": "상대의 전술 회로에 침투한다.",
+    "ability": "지정한 상대의 다음 카드 효과 1회 무효화",
+    "condition": "자신의 턴, 대상 생존",
+    "cooldown": "게임당 2회",
+    "duration": "다음 카드 1회",
+    "effectKey": "hack"
+  },
+  {
+    "id": "class_03",
+    "name": "아르카나 메이지",
+    "description": "마법진에 에테르를 축적한다.",
+    "ability": "다음 공격 마법 피해 +2",
+    "condition": "자신의 턴",
+    "cooldown": "턴당 1회",
+    "duration": "다음 공격 1회",
+    "effectKey": "arcana"
+  },
+  {
+    "id": "class_04",
+    "name": "에테르 연금술사",
+    "description": "불안정한 촉매로 효과를 증폭한다.",
+    "ability": "다음 카드의 수치 효과 +2 (회복/피해/방어)",
+    "condition": "자신의 턴",
+    "cooldown": "턴당 1회",
+    "duration": "다음 카드 1회",
+    "effectKey": "alchemist"
+  },
+  {
+    "id": "class_05",
+    "name": "아케인 거너",
+    "description": "마력탄으로 방어의 틈을 노린다.",
+    "ability": "다음 공격이 방어 2를 관통",
+    "condition": "자신의 턴",
+    "cooldown": "턴당 1회",
+    "duration": "다음 공격 1회",
+    "effectKey": "pierce"
+  },
+  {
+    "id": "class_06",
+    "name": "네크로맨서",
+    "description": "생명력을 에테르로 되돌린다.",
+    "ability": "공격 적중 시 35% 확률로 체력 2 회복",
+    "condition": "공격 적중 시",
+    "cooldown": "턴당 최대 1회",
+    "duration": "즉시",
+    "effectKey": "necro"
+  },
+  {
+    "id": "class_07",
+    "name": "마도공학자",
+    "description": "전투 중 장비를 재조립한다.",
+    "ability": "장착 장비의 내구도 2 회복",
+    "condition": "자신의 턴, 내구도 있는 장비",
+    "cooldown": "턴당 1회",
+    "duration": "즉시",
+    "effectKey": "repair"
+  },
+  {
+    "id": "class_08",
+    "name": "성휘 기사",
+    "description": "성휘 보호막으로 아군이 아닌 자신을 지킨다.",
+    "ability": "보호막 4 획득",
+    "condition": "자신의 턴",
+    "cooldown": "턴당 1회",
+    "duration": "다음 피해까지",
+    "effectKey": "shield"
+  },
+  {
+    "id": "class_09",
+    "name": "팬텀 로그",
+    "description": "잔상으로 공격 궤도를 벗어난다.",
+    "ability": "다음 단일 대상 공격 1회 회피",
+    "condition": "자신의 턴",
+    "cooldown": "턴당 1회",
+    "duration": "다음 공격 1회",
+    "effectKey": "evade"
+  },
+  {
+    "id": "class_10",
+    "name": "드래곤 블러드",
+    "description": "용의 혈통이 위기에서 깨어난다.",
+    "ability": "체력이 최대치의 35% 이하일 때 공격 피해 +2",
+    "condition": "상시",
+    "cooldown": "상시",
+    "duration": "조건 충족 중",
+    "effectKey": "dragon"
+  },
+  {
+    "id": "class_11",
+    "name": "크로노맨서",
+    "description": "시간의 실을 당겨 상처를 되감는다.",
+    "ability": "직전에 받은 피해의 절반(올림)을 회복",
+    "condition": "피해를 받은 뒤 자신의 턴",
+    "cooldown": "게임당 2회",
+    "duration": "즉시",
+    "effectKey": "rewind"
+  },
+  {
+    "id": "class_12",
+    "name": "비스트 마스터",
+    "description": "에테르 야수를 불러 공격을 대신 받게 한다.",
+    "ability": "소환수 보호막 3 생성",
+    "condition": "자신의 턴",
+    "cooldown": "턴당 1회",
+    "duration": "다음 피해까지",
+    "effectKey": "beast"
+  },
+  {
+    "id": "class_13",
+    "name": "보이드 워커",
+    "description": "공허와 거래해 효과를 강화한다.",
+    "ability": "체력 2 소모, 다음 카드 수치 효과 +3",
+    "condition": "자신의 턴, 체력 4 초과",
+    "cooldown": "턴당 1회",
+    "duration": "다음 카드 1회",
+    "effectKey": "void"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "king",
+    "name": "왕",
+    "tenPlayerSeats": 1,
+    "effect": "공격 피해 +10%",
+    "duty": "왕명·조세 징수",
+    "authority": "생존자 신분 재판"
+  },
+  {
+    "id": "duke",
+    "name": "공작",
+    "tenPlayerSeats": 1,
+    "effect": "보호막 획득량 +10%",
+    "duty": "영지 보급"
+  },
+  {
+    "id": "count",
+    "name": "백작",
+    "tenPlayerSeats": 2,
+    "effect": "받는 피해 10% 감소",
+    "duty": "영지 순찰"
+  },
+  {
+    "id": "commoner",
+    "name": "평민",
+    "tenPlayerSeats": 4,
+    "effect": "회복량 +10%",
+    "duty": "생산 노동"
+  },
+  {
+    "id": "lowborn",
+    "name": "천민",
+    "tenPlayerSeats": 2,
+    "effect": "공격 10% 확률 회피",
+    "duty": "암시장 거래"
+  }
+]
