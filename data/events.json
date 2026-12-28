@@ -6,7 +6,8 @@
     "effect": {
       "damageBonus": 1
     },
-    "visual": "storm"
+    "visual": "storm",
+    "theme": "steampunk"
   },
   {
     "id": "ev02",
@@ -15,7 +16,8 @@
     "effect": {
       "drawBonus": 1
     },
-    "visual": "aurora"
+    "visual": "aurora",
+    "theme": "fantasy"
   },
   {
     "id": "ev03",
@@ -24,7 +26,8 @@
     "effect": {
       "roundDamage": 1
     },
-    "visual": "frost"
+    "visual": "frost",
+    "theme": "cyberpunk"
   },
   {
     "id": "ev04",
@@ -33,7 +36,8 @@
     "effect": {
       "roundShield": 2
     },
-    "visual": "guardian"
+    "visual": "guardian",
+    "theme": "fantasy"
   },
   {
     "id": "ev08",
@@ -42,7 +46,8 @@
     "effect": {
       "firstBloodDraw": true
     },
-    "visual": "hunt"
+    "visual": "hunt",
+    "theme": "steampunk"
   },
   {
     "id": "ev11",
@@ -51,7 +56,8 @@
     "effect": {
       "damageBonus": 2
     },
-    "visual": "bloodmoon"
+    "visual": "bloodmoon",
+    "theme": "fantasy"
   },
   {
     "id": "ev12",
@@ -60,7 +66,8 @@
     "effect": {
       "roundHeal": 2
     },
-    "visual": "rain"
+    "visual": "rain",
+    "theme": "cyberpunk"
   },
   {
     "id": "ev16",
@@ -69,7 +76,8 @@
     "effect": {
       "chaos": 3
     },
-    "visual": "dice"
+    "visual": "dice",
+    "theme": "steampunk"
   },
   {
     "id": "ev20",
@@ -78,6 +86,7 @@
     "effect": {
       "roundShield": 1
     },
-    "visual": "forge"
+    "visual": "forge",
+    "theme": "cyberpunk"
   }
 ]

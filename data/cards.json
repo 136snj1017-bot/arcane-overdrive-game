@@ -2,82 +2,73 @@
   {
     "id": "c001",
     "name": "에테르 절단검",
-    "type": "무기",
+    "type": "공격",
     "rarity": "일반",
-    "description": "장비한다. 공격 피해 +2. 내구도 4.",
-    "condition": "장비 슬롯이 비어 있거나 교체 가능",
+    "description": "무기 카드에 포함된 에테르 절단검의 궤적을 그대로 투사한다.",
+    "condition": "자신의 턴, 생존한 상대 지정",
     "effect": {
-      "slot": "weapon",
-      "attack": 2,
-      "durability": 4
+      "damage": 8,
+      "accuracy": 92
     },
-    "target": "self",
-    "duration": 1,
-    "visual": "무기"
+    "target": "target",
+    "duration": 0,
+    "visual": "공격"
   },
   {
     "id": "c002",
     "name": "황동 위상 방패",
-    "type": "방패",
+    "type": "방어",
     "rarity": "희귀",
-    "description": "장착 시 방어력 +2. 내구도 3.",
-    "condition": "장비 슬롯이 비어 있거나 교체 가능",
+    "description": "황동 위상 방패를 전개해 공격을 흡수한다.",
+    "condition": "자신의 턴 또는 공격 대응 시",
     "effect": {
-      "slot": "shield",
-      "armor": 2,
-      "durability": 3
+      "shield": 4
     },
     "target": "self",
     "duration": 1,
-    "visual": "방패"
+    "visual": "방어"
   },
   {
     "id": "c003",
     "name": "용비늘 투구",
-    "type": "투구",
+    "type": "방어",
     "rarity": "희귀",
-    "description": "최대 체력 +2. 내구도 3.",
-    "condition": "장비 슬롯이 비어 있거나 교체 가능",
+    "description": "용비늘 투구의 충격 분산 구조로 피해를 줄인다.",
+    "condition": "자신의 턴 또는 공격 대응 시",
     "effect": {
-      "slot": "helmet",
-      "maxHp": 2,
-      "durability": 3
+      "shield": 3
     },
     "target": "self",
     "duration": 1,
-    "visual": "투구"
+    "visual": "방어"
   },
   {
     "id": "c004",
     "name": "증기동력 흉갑",
-    "type": "갑옷",
+    "type": "방어",
     "rarity": "일반",
-    "description": "방어력 +1. 내구도 4.",
-    "condition": "장비 슬롯이 비어 있거나 교체 가능",
+    "description": "증기동력 흉갑을 순간 전개해 피해를 흡수한다.",
+    "condition": "자신의 턴 또는 공격 대응 시",
     "effect": {
-      "slot": "armor",
-      "armor": 1,
-      "durability": 4
+      "shield": 4
     },
     "target": "self",
     "duration": 1,
-    "visual": "갑옷"
+    "visual": "방어"
   },
   {
     "id": "c005",
     "name": "성운 나침반",
-    "type": "장신구",
+    "type": "특수 효과",
     "rarity": "영웅",
-    "description": "턴 시작 시 10% 확률로 카드 1장 추가 드로우.",
-    "condition": "장비 슬롯이 비어 있거나 교체 가능",
+    "description": "성운 나침반의 좌표를 해독해 카드 1장을 추가로 확보한다.",
+    "condition": "자신의 턴",
     "effect": {
-      "slot": "trinket",
-      "bonusDraw": 0.1,
-      "durability": 3
+      "draw": 1
     },
     "target": "self",
-    "duration": 1,
-    "visual": "장신구"
+    "duration": 0,
+    "visual": "전술"
   },
   {
     "id": "c006",
@@ -439,169 +430,146 @@
   {
     "id": "cx031",
     "name": "태엽식 폭풍창",
-    "type": "무기",
+    "type": "공격",
     "rarity": "희귀",
-    "description": "공격력 +3. 공격 카드 사용 시 내구도 5 소모.",
-    "condition": "카드 사용 가능 시",
+    "description": "태엽식 폭풍창을 발사해 중장갑도 꿰뚫는다.",
+    "condition": "자신의 턴, 생존한 상대 지정",
     "effect": {
-      "slot": "weapon",
-      "attack": 3,
-      "durability": 5
+      "damage": 10,
+      "accuracy": 88
     },
-    "target": "self",
-    "duration": 1,
-    "visual": "무기"
+    "target": "target",
+    "duration": 0,
+    "visual": "공격"
   },
   {
     "id": "cx032",
     "name": "성운 절연 망토",
-    "type": "갑옷",
+    "type": "방어",
     "rarity": "희귀",
-    "description": "장착 시 방어력 +1, 첫 상태 이상 1회 무효화.",
-    "condition": "카드 사용 가능 시",
+    "description": "성운 절연 망토가 피해와 상태 이상을 차단한다.",
+    "condition": "자신의 턴 또는 공격 대응 시",
     "effect": {
-      "slot": "armor",
-      "armor": 1,
-      "durability": 4,
-      "statusWard": 1
+      "shield": 3
     },
     "target": "self",
     "duration": 1,
-    "visual": "갑옷"
+    "visual": "방어"
   },
   {
     "id": "cx033",
     "name": "크로노 코어",
-    "type": "장신구",
+    "type": "특수 효과",
     "rarity": "영웅",
-    "description": "턴 시작 시 추가 카드 1장 확률 35%.",
-    "condition": "카드 사용 가능 시",
+    "description": "크로노 코어를 과부하시켜 카드 2장을 확보한다.",
+    "condition": "자신의 턴",
     "effect": {
-      "slot": "trinket",
-      "bonusDraw": 0.35,
-      "durability": 5
+      "draw": 2
     },
     "target": "self",
-    "duration": 1,
-    "visual": "장신구"
+    "duration": 0,
+    "visual": "전술"
   },
   {
     "id": "cx034",
     "name": "심연의 왕관",
-    "type": "투구",
+    "type": "방어",
     "rarity": "전설",
-    "description": "최대 체력 +5. 악마의 속삭임에 저항한다.",
-    "condition": "카드 사용 가능 시",
+    "description": "심연의 왕관이 충격을 흡수하고 저주를 차단한다.",
+    "condition": "자신의 턴 또는 공격 대응 시",
     "effect": {
-      "slot": "helmet",
-      "maxHp": 5,
-      "durability": 4,
-      "curseWard": 1
+      "shield": 5
     },
     "target": "self",
     "duration": 1,
-    "visual": "투구"
+    "visual": "방어"
   },
   {
     "id": "cx035",
     "name": "룬 각인 흉갑",
-    "type": "갑옷",
+    "type": "방어",
     "rarity": "영웅",
-    "description": "방어력 +3. 내구도 4.",
-    "condition": "카드 사용 가능 시",
+    "description": "룬 각인 흉갑이 강력한 충격을 흡수한다.",
+    "condition": "자신의 턴 또는 공격 대응 시",
     "effect": {
-      "slot": "armor",
-      "armor": 3,
-      "durability": 4
+      "shield": 6
     },
     "target": "self",
     "duration": 1,
-    "visual": "갑옷"
+    "visual": "방어"
   },
   {
     "id": "cx036",
     "name": "기계수호자의 팔찌",
-    "type": "장신구",
+    "type": "특수 효과",
     "rarity": "희귀",
-    "description": "보호막 +2를 얻고 소환수 보호를 부여한다.",
-    "condition": "카드 사용 가능 시",
+    "description": "기계수호자의 팔찌에서 보호막과 소환수 방호장을 전개한다.",
+    "condition": "자신의 턴",
     "effect": {
-      "slot": "trinket",
       "shield": 2,
-      "beast": 2,
-      "durability": 3
+      "guardian": 2
     },
     "target": "self",
-    "duration": 1,
-    "visual": "장신구"
+    "duration": 0,
+    "visual": "전술"
   },
   {
     "id": "cx037",
     "name": "용맥 증폭기",
-    "type": "장신구",
+    "type": "특수 효과",
     "rarity": "전설",
-    "description": "다음 공격 피해 +4. 대신 체력 2를 소모한다.",
-    "condition": "카드 사용 가능 시",
+    "description": "용맥 증폭기의 출력을 다음 공격에 집중한다. 체력 2를 소모한다.",
+    "condition": "자신의 턴",
     "effect": {
-      "slot": "trinket",
       "nextPower": 4,
-      "selfDamage": 2,
-      "durability": 2
+      "selfDamage": 2
     },
     "target": "self",
-    "duration": 1,
-    "visual": "장신구"
+    "duration": 0,
+    "visual": "전술"
   },
   {
     "id": "cx038",
     "name": "유령철 장검",
-    "type": "무기",
+    "type": "공격",
     "rarity": "영웅",
-    "description": "공격력 +4. 장착 시 즉시 보호막 2.",
-    "condition": "카드 사용 가능 시",
+    "description": "유령철 장검의 일격으로 큰 피해를 준다.",
+    "condition": "자신의 턴, 생존한 상대 지정",
     "effect": {
-      "slot": "weapon",
-      "attack": 4,
-      "durability": 3,
-      "shield": 2
+      "damage": 12,
+      "accuracy": 90
     },
-    "target": "self",
-    "duration": 1,
-    "visual": "무기"
+    "target": "target",
+    "duration": 0,
+    "visual": "공격"
   },
   {
     "id": "cx039",
     "name": "수정 렌즈 투구",
-    "type": "투구",
+    "type": "방어",
     "rarity": "희귀",
-    "description": "눈부심과 환각을 막는 광학 렌즈. 방어력 +1.",
-    "condition": "카드 사용 가능 시",
+    "description": "수정 렌즈 투구가 충격과 눈부심을 차단한다.",
+    "condition": "자신의 턴 또는 공격 대응 시",
     "effect": {
-      "slot": "helmet",
-      "armor": 1,
-      "blindWard": 1,
-      "durability": 4
+      "shield": 3
     },
     "target": "self",
     "duration": 1,
-    "visual": "투구"
+    "visual": "방어"
   },
   {
     "id": "cx040",
     "name": "불사조 깃 장식",
-    "type": "장신구",
+    "type": "특수 효과",
     "rarity": "전설",
-    "description": "최대 체력 +3 및 1회 부활 보호.",
-    "condition": "카드 사용 가능 시",
+    "description": "불사조 깃 장식의 잔광이 치명상을 한 번 막아낸다.",
+    "condition": "자신의 턴",
     "effect": {
-      "slot": "trinket",
-      "maxHp": 3,
-      "lastStand": true,
-      "durability": 1
+      "lastStand": true
     },
     "target": "self",
-    "duration": 1,
-    "visual": "장신구"
+    "duration": 0,
+    "visual": "전술"
   },
   {
     "id": "cx041",
@@ -1040,19 +1008,19 @@
   },
   {
     "id": "cx071",
-    "name": "흡혈 나노섬유",
-    "type": "장신구",
+    "name": "흡혈 나노섬유 타격",
+    "type": "공격",
     "rarity": "영웅",
-    "description": "공격 적중 시 생명력 흡수 2를 부여하는 장비.",
-    "condition": "카드 사용 가능 시",
+    "description": "나노섬유를 감아 적을 찌르고 적중 피해 2만큼 생명력을 회수한다.",
+    "condition": "자신의 턴, 생존한 상대 지정",
     "effect": {
-      "slot": "trinket",
-      "lifesteal": 2,
-      "durability": 4
+      "damage": 5,
+      "accuracy": 90,
+      "lifesteal": 2
     },
-    "target": "self",
-    "duration": 1,
-    "visual": "장신구"
+    "target": "target",
+    "duration": 0,
+    "visual": "공격"
   },
   {
     "id": "cx072",
