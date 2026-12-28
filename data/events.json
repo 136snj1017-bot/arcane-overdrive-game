@@ -144,33 +144,6 @@
     "visual": "dice"
   },
   {
-    "id": "ev17",
-    "name": "왕관의 조칙",
-    "description": "왕권이 강화된다. 왕은 이번 라운드에 신분 재판을 한 번 더 사용할 수 있다.",
-    "effect": {
-      "royalEdict": true
-    },
-    "visual": "crown"
-  },
-  {
-    "id": "ev18",
-    "name": "귀족의 연회",
-    "description": "귀족들이 사교를 벌인다. 왕·공작·백작은 보호막 2를 얻는다.",
-    "effect": {
-      "nobleShield": 2
-    },
-    "visual": "feast"
-  },
-  {
-    "id": "ev19",
-    "name": "평민 봉기",
-    "description": "민중의 기세가 오른다. 평민과 천민은 카드 1장을 얻는다.",
-    "effect": {
-      "commonDraw": 1
-    },
-    "visual": "revolt"
-  },
-  {
     "id": "ev20",
     "name": "대장간 축제",
     "description": "장비가 재정비된다. 모든 생존자가 보호막 1을 얻는다.",

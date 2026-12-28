@@ -14,3 +14,19 @@
 
 .response-panel{margin:12px 0;padding:13px 15px;border:1px solid rgba(239,110,99,.55);background:rgba(91,25,31,.24);border-radius:10px;display:flex;gap:9px;align-items:center;flex-wrap:wrap;color:#ffd5ce}
 .response-panel:empty{display:none}.response-panel span{font-size:12px;color:#e9b8b3}.response-options{display:flex;gap:7px;flex-wrap:wrap}
+
+/* ARCANE OVERDRIVE · layered card defense */
+.combat-protocol{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 16px;padding:12px 16px;border:1px solid rgba(120,150,255,.22);border-radius:12px;background:linear-gradient(110deg,rgba(67,54,130,.22),rgba(15,25,43,.72))}
+.combat-protocol span{font-size:10px;letter-spacing:.18em;color:#9d8cff}
+.combat-protocol b{font-size:12px;color:#dce4ff;font-weight:600}
+.combat-protocol small{margin-left:auto;color:#ffb7a6}
+.response-options{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.response-options .defense-choice{display:flex;flex-direction:column;gap:3px;align-items:flex-start;border:1px solid rgba(128,150,205,.35);background:linear-gradient(145deg,#202b43,#101827);min-width:112px}
+.response-options .defense-choice.selected{border-color:#a58cff;background:linear-gradient(145deg,#493b78,#1a2540);box-shadow:0 0 16px rgba(145,115,255,.2)}
+.defense-choice small{font-size:10px;color:#9ce7e0}
+.card{position:relative;overflow:hidden;border:1px solid rgba(143,162,220,.38);border-radius:12px;background:linear-gradient(155deg,#26324d 0%,#111a2b 58%,#17152d 100%);box-shadow:0 8px 20px rgba(0,0,0,.28);transition:transform .16s,border-color .16s}
+.card:before{content:"";position:absolute;inset:5px;border:1px solid rgba(180,190,235,.14);border-radius:8px;pointer-events:none}
+.card:hover{transform:translateY(-5px);border-color:#a58cff}
+.card.selected{border-color:#b8a0ff;box-shadow:0 0 18px rgba(154,126,255,.3)}
+
+.card-stat{display:block;margin:7px 0;color:#9ee9e0;font-size:11px;letter-spacing:.04em;text-shadow:0 0 10px rgba(80,220,205,.22)}
