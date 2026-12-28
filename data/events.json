@@ -36,33 +36,6 @@
     "visual": "guardian"
   },
   {
-    "id": "ev05",
-    "name": "악마의 만찬",
-    "description": "악마의 속삭임이 강해진다. 공격 적중 시 공격자는 체력 1을 회복한다.",
-    "effect": {
-      "demonHeal": 1
-    },
-    "visual": "demon"
-  },
-  {
-    "id": "ev06",
-    "name": "마나 가뭄",
-    "description": "주변 마력이 말라붙는다. 라운드 시작 시 손패가 5장 초과인 플레이어는 1장 버린다.",
-    "effect": {
-      "manaDrought": true
-    },
-    "visual": "void"
-  },
-  {
-    "id": "ev07",
-    "name": "시간의 역류",
-    "description": "시간이 불안정해진다. 라운드 시작 시 모든 생존자가 체력 1을 회복한다.",
-    "effect": {
-      "roundHeal": 1
-    },
-    "visual": "time"
-  },
-  {
     "id": "ev08",
     "name": "현상금 사냥꾼",
     "description": "첫 공격을 성공시킨 플레이어는 카드 1장을 뽑는다.",
@@ -70,24 +43,6 @@
       "firstBloodDraw": true
     },
     "visual": "hunt"
-  },
-  {
-    "id": "ev09",
-    "name": "차원 균열",
-    "description": "공간이 뒤틀린다. 모든 플레이어의 보호막이 1 감소한다.",
-    "effect": {
-      "shieldDecay": 1
-    },
-    "visual": "rift"
-  },
-  {
-    "id": "ev10",
-    "name": "기계 정령의 행진",
-    "description": "기계 정령이 각 플레이어를 지킨다. 라운드 시작 시 보호막 1을 얻는다.",
-    "effect": {
-      "roundShield": 1
-    },
-    "visual": "machine"
   },
   {
     "id": "ev11",
@@ -108,33 +63,6 @@
     "visual": "rain"
   },
   {
-    "id": "ev13",
-    "name": "해킹 대란",
-    "description": "전장 네트워크가 흔들린다. 라운드마다 모든 생존자가 카드 1장을 뽑는다.",
-    "effect": {
-      "drawBonus": 1
-    },
-    "visual": "hack"
-  },
-  {
-    "id": "ev14",
-    "name": "용의 숨결",
-    "description": "용의 불꽃이 전장을 휩쓴다. 라운드 시작 시 무작위 생존자 1명이 3 피해를 받는다.",
-    "effect": {
-      "randomDamage": 3
-    },
-    "visual": "dragon"
-  },
-  {
-    "id": "ev15",
-    "name": "무중력 무도회",
-    "description": "공중 부양 장치가 작동한다. 방어구의 피해 감소가 1 줄어든다.",
-    "effect": {
-      "armorPierce": 1
-    },
-    "visual": "gravity"
-  },
-  {
     "id": "ev16",
     "name": "운명의 주사위",
     "description": "라운드 시작 시 무작위 플레이어가 체력 3을 얻거나 잃는다.",
@@ -151,41 +79,5 @@
       "roundShield": 1
     },
     "visual": "forge"
-  },
-  {
-    "id": "ev21",
-    "name": "역병 안개",
-    "description": "역병이 퍼진다. 무작위 생존자 2명이 중독에 걸린다.",
-    "effect": {
-      "randomPoison": 2
-    },
-    "visual": "plague"
-  },
-  {
-    "id": "ev22",
-    "name": "용의 조세",
-    "description": "용이 보물을 요구한다. 가장 많은 보호막을 가진 자가 보호막 3을 잃는다.",
-    "effect": {
-      "richShieldTax": 3
-    },
-    "visual": "dragon"
-  },
-  {
-    "id": "ev23",
-    "name": "성자의 기적",
-    "description": "모든 생존자가 체력 2를 회복한다.",
-    "effect": {
-      "roundHeal": 2
-    },
-    "visual": "holy"
-  },
-  {
-    "id": "ev24",
-    "name": "차원 폭주",
-    "description": "차원이 요동친다. 모든 생존자에게 2 피해를 준다.",
-    "effect": {
-      "roundDamage": 2
-    },
-    "visual": "rift"
   }
 ]

@@ -10,9 +10,11 @@ for(const [name,items] of [['cards',cards],['classes',classes],['events',events]
 }
 assert(classes.length===13,'Expected 13 classes');
 assert(!fs.existsSync(path.join(data,'ranks.json')),'Ranks data should be removed');
-assert(cards.length>=100,'Expected 100+ cards');
-assert(events.length>=20,'Expected 20+ non-rank world events');
+assert(cards.length>=130,'Expected expanded card pool');
+assert(events.length<=12,'World events should stay concise');
 assert(!events.some(e=>['ev17','ev18','ev19'].includes(e.id)),'Rank-specific events must be removed');
 assert(cards.some(c=>c.type==='방어'&&c.effect.shield>0),'Expected numeric defense cards');
 assert(cards.every(c=>c.effect&&c.target),'Every card needs effect and target data');
+assert(cards.filter(c=>c.type==='공격').length>=35,'Need a larger attack card pool');
+assert(cards.filter(c=>c.type==='방어').length>=25,'Need a larger defense card pool');
 console.log(`Validated ${cards.length} cards, ${classes.length} job protocols and ${events.length} world events.`);
