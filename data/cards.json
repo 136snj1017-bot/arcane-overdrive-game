@@ -342,10 +342,10 @@
   },
   {
     "id": "c025",
-    "name": "마나 배터리",
+    "name": "에테르 축전기",
     "type": "특수 효과",
     "rarity": "일반",
-    "description": "카드 1장을 뽑고 방어막 1을 얻는다.",
+    "description": "카드 1장을 뽑고 보호막 1을 얻는다.",
     "condition": "자신",
     "effect": {
       "draw": 1,
@@ -1416,67 +1416,65 @@
     "name": "해왕의 청금석",
     "type": "회복",
     "rarity": "희귀",
-    "description": "MP 4를 회복한다.",
+    "description": "체력을 5 회복한다.",
     "condition": "자신의 턴",
     "effect": {
-      "mp": 4
+      "heal": 5
     },
     "target": "self",
     "duration": 0,
-    "visual": "마나"
+    "visual": "회복"
   },
   {
     "id": "c100",
-    "name": "상단의 황금 증서",
+    "name": "전장의 보급품",
     "type": "특수 효과",
     "rarity": "일반",
-    "description": "금 5를 획득한다.",
+    "description": "전투에 필요한 카드 1장을 추가로 뽑는다.",
     "condition": "자신의 턴",
     "effect": {
-      "gold": 5
+      "draw": 1
     },
     "target": "self",
     "duration": 0,
-    "visual": "금화"
+    "visual": "보급"
   },
   {
     "id": "c101",
-    "name": "징세관의 사슬",
+    "name": "속박의 사슬",
     "type": "특수 효과",
     "rarity": "희귀",
-    "description": "대상에게서 금 3을 빼앗는다.",
+    "description": "대상의 움직임을 묶어 다음 공격을 약화시킨다.",
     "condition": "대상 생존",
     "effect": {
-      "stealGold": 3
+      "weaken": 1
     },
     "target": "target",
     "duration": 0,
-    "visual": "사슬"
+    "visual": "속박"
   },
   {
     "id": "c102",
-    "name": "마력 환전",
+    "name": "에테르 순환",
     "type": "특수 효과",
     "rarity": "희귀",
-    "description": "금 3을 소모해 MP 3을 회복한다.",
-    "condition": "금 3 이상",
+    "description": "에테르를 순환시켜 보호막 3을 얻는다.",
+    "condition": "자신의 턴",
     "effect": {
-      "gold": -3,
-      "mp": 3
+      "shield": 3
     },
     "target": "self",
     "duration": 0,
-    "visual": "환전"
+    "visual": "보호"
   },
   {
     "id": "c103",
     "name": "천공의 낙뢰",
     "type": "공격",
     "rarity": "희귀",
-    "description": "MP 3을 소모해 대상에게 6 피해를 준다.",
-    "condition": "MP 3 이상",
+    "description": "대상에게 6 피해를 준다.",
+    "condition": "자신의 턴",
     "effect": {
-      "mpCost": 3,
       "damage": 6
     },
     "target": "target",
@@ -1488,10 +1486,9 @@
     "name": "성역의 재생",
     "type": "회복",
     "rarity": "희귀",
-    "description": "MP 2를 소모해 체력 6을 회복한다.",
-    "condition": "MP 2 이상",
+    "description": "체력 6을 회복한다.",
+    "condition": "자신의 턴",
     "effect": {
-      "mpCost": 2,
       "heal": 6
     },
     "target": "self",
@@ -1503,10 +1500,9 @@
     "name": "공허의 봉인",
     "type": "상태 이상",
     "rarity": "전설",
-    "description": "MP 4를 소모해 대상의 다음 카드를 무효화한다.",
-    "condition": "MP 4 이상",
+    "description": "대상의 다음 카드를 무효화한다.",
+    "condition": "자신의 턴",
     "effect": {
-      "mpCost": 4,
       "hack": true
     },
     "target": "target",
@@ -1518,10 +1514,9 @@
     "name": "에테르 환류",
     "type": "특수 효과",
     "rarity": "일반",
-    "description": "MP 1을 소모해 카드 2장을 뽑는다.",
-    "condition": "MP 1 이상",
+    "description": "카드 2장을 뽑는다.",
+    "condition": "자신의 턴",
     "effect": {
-      "mpCost": 1,
       "draw": 2
     },
     "target": "self",
@@ -1963,19 +1958,5 @@
     "target": "self",
     "duration": 1,
     "visual": "방어"
-  },
-  {
-    "id": "c137",
-    "name": "차원 거래 허가증",
-    "type": "특수 효과",
-    "rarity": "희귀",
-    "description": "소지 카드를 다른 플레이어에게 판매할 때 사용한다.",
-    "condition": "거래 화면에서 사용",
-    "effect": {
-      "tradePermit": true
-    },
-    "target": "self",
-    "duration": 1,
-    "visual": "거래"
   }
 ]
